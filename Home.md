@@ -18,6 +18,8 @@ Ce produit permet, d’une façon plus ludique qu’un enseignement traditionnel
 
 
 Illustration de cheminements de neutrons dans un milieu non absorbant
+
+
 ## Table des matières
 
 ### Présentation
@@ -65,3 +67,6 @@ Illustration de cheminements de neutrons dans un milieu non absorbant
 
 ### 10 – Les contre-réactions
       Présentation et 1 logiciel commenté
+
+
+
