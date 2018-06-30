@@ -138,16 +138,20 @@ Adresse :
 
 
 souhaite recevoir ...... exemplaires de NAO au prix de 100 € pièce, port compris.
-***
 
 (Étudiants : 50 € ; fournir un justificatif.)
 
 _Commande à envoyer par la Poste à :_
 Paul REUSS
+
 Jardins de Courcelle, bâtiment B,
+
 171, avenue du Général Leclerc,
+
 91190  GIF-SUR-YVETTE
+
 _ou par courriel à :_
+
 paul.reuss@orange.fr
 
 
