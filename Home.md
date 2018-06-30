@@ -17,7 +17,7 @@ Ce produit permet, d’une façon plus ludique qu’un enseignement traditionnel
 
 
 
-Illustration de cheminements de neutrons dans un milieu non absorbant
+_Illustration de cheminements de neutrons dans un milieu non absorbant_
 
 
 ## Table des matières
@@ -67,6 +67,81 @@ Illustration de cheminements de neutrons dans un milieu non absorbant
 
 ### 10 – Les contre-réactions
       Présentation et 1 logiciel commenté
+
+
+
+Mode d’emploi
+
+
+-	Si vous ne l’avez pas encore fait sur votre ordinateur, téléchargez (gratuitement) Python 3.5 à partir du site :
+
+https://www.python.org/downloads/release/python-350/
+
+-	Double-cliquez sur l’un des fichiers de la clef USB fournie dont le nom se termine par .py (pour exécuter un programme) ou par .pdf (pour afficher une notice et, si vous le souhaitez, l’imprimer).
+-	Vous pouvez aussi – et de préférence – passer par le « menu » simple et convivial qui vous est proposé ; pour cela, double-cliquez soit sur NAO.py, soit sur Abordage.py. Ce «  menu » vous donne accès soit aux notices, soit aux programmes, en cliquant sur une case située respectivement à gauche ou à droite.
+
+
+
+
+
+
+
+
+ 
+
+
+_Comme des kangourous cheminant sur un sentier parsemé de trappes, beaucoup de neutrons_
+_parviennent à se ralentir sans disparaître, en « sautant » par-dessus les résonances_
+
+
+
+
+
+Qu’est-ce que la neutronique ?
+
+
+La neutronique est l’étude et le calcul des phénomènes gouvernant le cheminement des neutrons dans la matière, ainsi que les réactions qu’ils y induisent, notamment les fissions de noyaux lourds à l’origine de la génération de puissance dans un réacteur nucléaire.
+
+
+
+
+# NAO
+
+
+À l’origine, l’auteur avait développé en Basic un certain nombre de logiciels destinés à illustrer ses enseignements de la neutronique au DEA de Physique des réacteurs nucléaires et diverses autres formations.
+
+NAO reprend dans leurs principes ces logiciels, mais l’ensemble a été entièrement repensé, modernisé et très largement développé.
+
+Par la variété des thèmes traités et par les approfondissements que permettent les notices, NAO peut se suffire à lui-même pour un apprentissage sérieux de la neutronique.
+
+
+
+
+
+
+
+## # Bon de commande
+
+
+Nom :                                                        Prénom :
+Adresse :
+
+
+
+
+
+souhaite recevoir         exemplaires de NAO au prix de 100 € pièce, port compris.
+(Étudiants : 50 € ; fournir un justificatif.)
+
+Commande à envoyer par la Poste à :
+Paul REUSS
+Jardins de Courcelle, bâtiment B,
+171, avenue du Général Leclerc,
+91190  GIF-SUR-YVETTE
+ou par courriel à :
+paul.reuss@orange.fr
+
+
 
 
 
