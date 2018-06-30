@@ -70,7 +70,7 @@ _Illustration de cheminements de neutrons dans un milieu non absorbant_
 
 
 
-Mode d’emploi
+## Mode d’emploi
 
 
 -	Si vous ne l’avez pas encore fait sur votre ordinateur, téléchargez (gratuitement) Python 3.5 à partir du site :
@@ -97,7 +97,7 @@ _parviennent à se ralentir sans disparaître, en « sautant » par-dessus les r
 
 
 
-Qu’est-ce que la neutronique ?
+## Qu’est-ce que la neutronique ?
 
 
 La neutronique est l’étude et le calcul des phénomènes gouvernant le cheminement des neutrons dans la matière, ainsi que les réactions qu’ils y induisent, notamment les fissions de noyaux lourds à l’origine de la génération de puissance dans un réacteur nucléaire.
