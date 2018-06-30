@@ -124,7 +124,9 @@ Par la variété des thèmes traités et par les approfondissements que permette
 
 
 Nom :
+
 Prénom :
+
 Adresse :
 
 
@@ -134,7 +136,10 @@ Adresse :
 
 
 
-souhaite recevoir         exemplaires de NAO au prix de 100 € pièce, port compris.
+
+souhaite recevoir ...... exemplaires de NAO au prix de 100 € pièce, port compris.
+***
+
 (Étudiants : 50 € ; fournir un justificatif.)
 
 _Commande à envoyer par la Poste à :_
