@@ -1,6 +1,6 @@
 Welcome to the NAO-Essai wiki!
 
- #  Neutronique
+ #  Neutronique animée par ordinateur
   #   animée
 # par ordinateur
 ![couv](https://github.com/reusspaul/NAO-Essai/couverture.jpg)
@@ -142,6 +142,7 @@ souhaite recevoir ...... exemplaires de NAO au prix de 100 € pièce, port comp
 (Étudiants : 50 € ; fournir un justificatif.)
 
 _Commande à envoyer par la Poste à :_
+
 Paul REUSS
 
 Jardins de Courcelle, bâtiment B,
