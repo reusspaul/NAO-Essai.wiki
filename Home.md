@@ -60,9 +60,8 @@ Illustration de cheminements de neutrons dans un milieu non absorbant
 ### 8 – Quelques aspects de la théorie du transport
       Présentation et 4 logiciels commentés
 
-### 9 – L’empoisonnement par les produits de fission
-      et l’évolution du combustible
-      Présentation et 5 logiciels commentés
+### 9 – L’empoisonnement par les produits de fission et l’évolution du combustible
+      Présentation et 5 logiciels commentés
 
 ### 10 – Les contre-réactions
       Présentation et 1 logiciel commenté
