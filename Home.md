@@ -134,7 +134,7 @@ Adresse :
 
 
 
-souhaite recevoir ...... exemplaires de NAO au prix de 100 € pièce, port compris.
+souhaite recevoir .......... exemplaires de NAO au prix de 100 € pièce, port compris.
 
 (Étudiants : 50 € ; fournir un justificatif.)
 
