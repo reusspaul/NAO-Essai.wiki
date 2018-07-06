@@ -3,7 +3,7 @@
  ![couv](https://github.com/reusspaul/NAO-Essai/couverture.jpg)
  ![logo](https://github.com/reusspaul/NAO-Essai/Logo.jpg)
 
-![logo](https://github.com/reusspaul/NAO-Essai/blob/master/Logo.jpg)
+![logo](https://github.com/reusspaul/NAO-Essai/blob/master/Logo-NAO.jpg)
 
 
 Paul REUSS
