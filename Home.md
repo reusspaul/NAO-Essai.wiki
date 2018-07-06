@@ -1,6 +1,8 @@
 
  #  Neutronique animée par ordinateur
  ![couv](https://github.com/reusspaul/NAO-Essai/couverture.jpg)
+ ![logo](https://github.com/reusspaul/NAO-Essai/Logo.jpg)
+
 
 Paul REUSS
 paul.reuss@orange.fr
@@ -10,6 +12,7 @@ NAO est un ensemble de 52 logiciels pédagogiques fonctionnant sous Python 3.5, 
 
 Ce produit permet, d’une façon plus ludique qu’un enseignement traditionnel, de faire un apprentissage complet de la neutronique, une science à la base de la physique des réacteurs nucléaires.
 
+![ivrogne](https://github.com/reusspaul/NAO-Essai/Ivrogne01.jpg)
 
 
 
